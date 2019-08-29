@@ -1,3 +1,5 @@
 Welcome to the MyProfile wiki!
 
-This Repository will be updated regularly with my knowledge update progress
+This Repository contains my knowledge update progress.
+
+-Purusothaman
