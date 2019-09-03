@@ -1,5 +1,7 @@
-Welcome to the MyProfile wiki!
+# Welcome to the MyProfile wiki!
 
-This Repository contains my knowledge update progress.
+This Repository contains Wiki Links to my knowledge update progress.
+> ### Puppet 
+> https://github.com/purusothaman-raghu/MyProfile/wiki/Puppet
 
 -Purusothaman
