@@ -1,6 +1,6 @@
 # Welcome to the MyProfile wiki!
+Wiki Home page for my knowledge update progress tracking.
 
-This Repository contains Wiki Links to my knowledge update progress.
 > ### Puppet 
 > https://github.com/purusothaman-raghu/MyProfile/wiki/Puppet
 
