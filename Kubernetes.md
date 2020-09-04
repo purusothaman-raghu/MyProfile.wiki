@@ -1,4 +1,1 @@
-## 1. CERTIFIED KUBERNETES ADMINISTRATOR (CKA)
-
-https://github.com/purusothaman-raghu/MyProfile/blob/master/Kubernetes/purusothaman-raghu-certified-kubernetes-administrator-cka-certificate.pdf
-***
+https://docs.google.com/viewer?url=https://raw.githubusercontent.com/purusothaman-raghu/MyProfile/master/Kubernetes/purusothaman-raghu-certified-kubernetes-administrator-cka-certificate.pdf
