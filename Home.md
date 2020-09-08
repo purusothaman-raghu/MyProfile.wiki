@@ -1,4 +1,4 @@
-# Welcome to the MyProfile wiki!
+# Welcome to MyProfile wiki!
 Wiki Home page for Skill Development progress.
 
 > ### Kubernetes
